@@ -42,6 +42,9 @@ Detail Button
 
 ![](../assets/img/112.png){ width="471" loading=lazy }
 
+!!! tip "Lebih mudah dengan video"
+    Lihat [Video panduan](#video-panduan) di bagian bawah halaman ini untuk contoh proses approval PM dan approval jadwal PM.
+
 - Proses approval pada masing-masing instansi sudah disesuaikan berdasarkan status PM sebelumnya dan proses approval nya hanya dapat dilakukan oleh user yang bersangkutan (atau user yang diberi hak akses).
 - Urutan tahapan proses approval:
 1. Approval Penyedia
@@ -92,3 +95,17 @@ Detail Form
 | Target Status | Memilih target status approval/rejected |
 | Sites | Memilih spesifik site yang ingin di update |
 | Note | Memberikan note pada PM ketika update status |
+
+## Video panduan { #video-panduan }
+
+### Approval PM
+
+Contoh proses update status approval PM (± 45 detik).
+
+<video controls preload="metadata" playsinline width="100%" src="../../assets/video/pm-approval.mp4"></video>
+
+### Approval jadwal PM
+
+Contoh proses approval jadwal (plan) PM (± 2,5 menit).
+
+<video controls preload="metadata" playsinline width="100%" src="../../assets/video/pm-scheduling-approval.mp4"></video>
