@@ -76,7 +76,8 @@ Update terbaru selalu ditulis di baris paling atas.
 
 | Tanggal | PIC | Menu | Detail |
 |---|---|---|---|
+| 2026-11-26 | Huda | Semua | • Perbaikan typo (Site 3435) dan teks nyasar di menu Summary<br>• Penghapusan heading kosong<br>• Penambahan link dokumentasi online<br>• Penambahan bagian Glosarium |
 | 2024-02-08 | Huda | Contract | • Penambahan flowchart SLA 1<br>• Penambahan flowchart SLA 2 |
 | 2023-10-23 | Huda | Preventive Maintenance | • Penambahan flowchart approval PM |
 | 2023-10-14 | Arief | Preventive Maintenance | • Penambahan proses atau tahapan approval |
-| 2023-10-14 | Arief | Site List | • Penambahan penjelasan untuk proses on/off penyedia |
+|   |   | Site List | • Penambahan penjelasan untuk proses on/off penyedia |
