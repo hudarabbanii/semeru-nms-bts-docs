@@ -80,4 +80,4 @@ Update terbaru selalu ditulis di baris paling atas.
 | 2024-02-08 | Huda | Contract | • Penambahan flowchart SLA 1<br>• Penambahan flowchart SLA 2 |
 | 2023-10-23 | Huda | Preventive Maintenance | • Penambahan flowchart approval PM |
 | 2023-10-14 | Arief | Preventive Maintenance | • Penambahan proses atau tahapan approval |
-|   |   | Site List | • Penambahan penjelasan untuk proses on/off penyedia |
+| 2023-10-14 | Arief | Site List | • Penambahan penjelasan untuk proses on/off penyedia |
