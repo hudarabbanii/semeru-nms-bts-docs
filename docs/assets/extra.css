@@ -1,0 +1,6 @@
+/* Wider content for screenshot-heavy pages */
+.md-grid { max-width: 1400px; }
+/* Keep small button screenshots compact inside tables */
+.md-typeset table:not([class]) td img { max-width: 220px; height: auto; }
+.md-typeset table:not([class]) td:first-child { white-space: nowrap; }
+.md-typeset img { border-radius: 4px; }

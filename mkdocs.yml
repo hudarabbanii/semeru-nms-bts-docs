@@ -1,0 +1,110 @@
+site_name: Semeru — NMS BTS
+site_description: Dokumentasi pengguna Network Monitoring System (NMS) BTS
+docs_dir: docs
+
+theme:
+  name: material
+  language: id
+  icon:
+    logo: material/radio-tower
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle: { icon: material/weather-night, name: Mode gelap }
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle: { icon: material/weather-sunny, name: Mode terang }
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - toc.follow
+
+plugins:
+  - search
+  - glightbox:
+      zoomable: true
+      skip_classes: [skip-lightbox]
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - assets/extra.css
+
+nav:
+  - "Beranda": index.md
+  - "Dashboard":
+      - "Dashboard": dashboard/dashboard.md
+      - "Dashboard BAKTI": dashboard/dashboard-bakti.md
+      - "Summary": dashboard/summary.md
+  - "Contract":
+      - contract/index.md
+      - "Contract Application": contract/contract-application.md
+      - "Contract List": contract/contract-list.md
+      - "SLA 2 Calculation": contract/sla-2-calculation.md
+      - "SLA 2 Special": contract/sla-2-special.md
+      - "SLA 3 Unknown": contract/sla-3-unknown.md
+      - "SLA 3 Kahar": contract/sla-3-kahar.md
+      - "Executive Summary": contract/executive-summary.md
+  - "Surat Peringatan":
+      - "Evaluasi SP 1": surat-peringatan/evaluasi-sp-1.md
+      - "Evaluasi SP 2": surat-peringatan/evaluasi-sp-2.md
+      - "Surat Peringatan": surat-peringatan/surat-peringatan.md
+  - "SLA Scoring": sla-scoring.md
+  - "Preventive Maintenance":
+      - preventive-maintenance/index.md
+      - "Summary": preventive-maintenance/summary.md
+      - "Preventive Maintenance": preventive-maintenance/preventive-maintenance.md
+  - "Log":
+      - "Visitor History": log/visitor-history.md
+      - "Admin Log": log/admin-log.md
+  - "Master":
+      - master/index.md
+      - "Penyedia": master/penyedia.md
+      - "Site": master/site.md
+      - "Sensor": master/sensor.md
+  - "Site":
+      - "Change Request": site/change-request.md
+      - "Site Detail": site/site-detail.md
+      - "Site Opsel": site/site-opsel.md
+      - "Site List": site/site-list.md
+  - "Trouble Ticket":
+      - "Problem Category": trouble-ticket/problem-category.md
+      - "Problem": trouble-ticket/problem.md
+      - "Dashboard Ticket": trouble-ticket/dashboard-ticket.md
+      - "History Ticket": trouble-ticket/history-ticket.md
+      - "Semeru Ticket": trouble-ticket/semeru-ticket.md
+  - "Report":
+      - "Report Trouble Ticket": report/report-trouble-ticket.md
+      - "Report Sensor Threshold": report/report-sensor-threshold.md
+      - "Report Modem Alarm Statecode": report/report-modem-alarm-statecode.md
+      - "Report Site LHBH": report/report-site-lhbh.md
+  - "Monitoring":
+      - "Unknown Time": monitoring/unknown-time.md
+      - "PMS Sync": monitoring/pms-sync.md
+  - "System":
+      - "My Profile": system/my-profile.md
+      - "User": system/user.md
+      - "User Group": system/user-group.md
+  - "Notifications & Auto Ticket":
+      - "Auto TT - Traffic BTS": notifications-dan-auto-ticket/auto-tt-traffic-bts.md
+  - "Glosarium": glosarium.md
